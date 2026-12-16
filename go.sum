@@ -1,0 +1,10 @@
+github.com/GRbit/go-pcre/v2 v2.0.0 h1:6p/N2g3+jMlY6hVh2p/l/twgBYqzISvZlhL63rWOmSQ=
+github.com/GRbit/go-pcre/v2 v2.0.0/go.mod h1:O39dDvuS/n7utG5Lr71GfJGmpUOfdIYVxwNPyrAoSKE=
+github.com/joho/godotenv v1.5.1 h1:7eLL/+HRGLY0ldzfGMeQkb7vMd0as4CfYvUVzLqw0N0=
+github.com/joho/godotenv v1.5.1/go.mod h1:f4LDr5Voq0i2e/R5DDNOoa2zzDfwtkZa6DnEwAbqwq4=
+github.com/prantlf/go-debug v1.0.0 h1:F/rYGC4b3wGLPVjeJsqH0eHK5LBTgngOVvQIiDyT13g=
+github.com/prantlf/go-debug v1.0.0/go.mod h1:mXLvmAUBBvjUFz4m+N6VnBg3w7tGZ/rbwbJkbb76mFs=
+github.com/prantlf/go-osutil v1.0.0 h1:i7W2JogpixfnyZ+IOjQhj8/Jh+LqO0Not1sBlXI18Qs=
+github.com/prantlf/go-osutil v1.0.0/go.mod h1:8Ex7MlVQzZhCOUjDjHpAb5sqld1zoMRkZyYIviLzgSQ=
+github.com/prantlf/go-strutil v1.0.0 h1:1OMWzeiPqqyVPQm5+1dBhD7AXj+jVgZqo1Lz2HlBlmo=
+github.com/prantlf/go-strutil v1.0.0/go.mod h1:eV4wqwrOaCuSrek5V4eUtWrBfjZeH+7MmFm4Nr1CL+o=
